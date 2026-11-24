@@ -7,17 +7,18 @@ I build **AI-assisted workflow automation and practical business systems** using
 
 📍 Lagos, Nigeria · 🌍 Open to global remote, contract and project-based opportunities
 
-**[55 JavaScript tests verified in GitHub Actions](https://github.com/okikisteve/ai-automation-portfolio/actions/runs/44909128270)** · [Runnable n8n workflow examples](https://github.com/okikisteve/ai-automation-portfolio/tree/main/examples) · [Creative storytelling samples](https://github.com/okikisteve/ai-automation-portfolio/tree/main/creative-writing-portfolio)
+**[55 JavaScript tests previously verified in GitHub Actions](https://github.com/okikisteve/ai-automation-portfolio/actions/runs/44909128270)** · [Nine new locally passing quotation tests](https://github.com/okikisteve/ai-automation-portfolio/tree/main/examples/quotation-cost-controls) · [Runnable n8n workflow examples](https://github.com/okikisteve/ai-automation-portfolio/tree/main/examples) · [Creative storytelling samples](https://github.com/okikisteve/ai-automation-portfolio/tree/main/creative-writing-portfolio)
 
 ## 🚀 Selected projects
 
 | Project | What it does | Current evidence |
 | --- | --- | --- |
+| **[Quotation Cost Controls](https://github.com/okikisteve/ai-automation-portfolio/tree/main/examples/quotation-cost-controls)** | Calculates transparent itemized estimates, admin fees, contingency and tax with explicit policy and integer money arithmetic | JavaScript, nine locally passing tests; **standalone demo, not a deployed invoicing system** |
 | **[Webhook Reliability & Delivery Policy](https://github.com/okikisteve/ai-automation-portfolio/tree/main/examples/reliable-webhook-delivery)** | Simulates retry/backoff decisions, duplicate suppression and manual conflict escalation for webhook events | Pure JavaScript, 19 tests and inactive n8n example; **no real network delivery or persistent idempotency** |
 | **[Investment Operations — Automation Discovery](https://github.com/okikisteve/ai-automation-portfolio/blob/main/projects/investment-services-automation-discovery.md)** | Maps potential CRM, follow-up and AI governance opportunities for an investment-services workflow | Anonymized assessment and proposal only; **not a client implementation** |
 | **[AI-Agent Booking Policy Gate](https://github.com/okikisteve/ai-automation-portfolio/tree/main/examples/agent-action-gate)** | Validates proposed agent booking actions against synthetic consent, hours, listing and availability checks; returns human-approval recommendation | Pure JavaScript, 14 unit tests and inactive authenticated n8n workflow; **not connected to an LLM or calendar** |
 | **[Incident Triage & Routing Demo](https://github.com/okikisteve/ai-automation-portfolio/tree/main/examples/incident-triage)** | Classifies simulated incidents by severity, impact and criticality without exposing alert summary | Pure JavaScript, 13 unit tests and inactive authenticated n8n workflow; **no external tickets/pages** |
-| **[Kachi & Reuben — Menswear Commerce Platform](https://github.com/okikisteve/ai-automation-portfolio/blob/main/projects/kachi-reuben-commerce-platform.md)** | Responsive menswear storefront preview, owner product studio, serverless order handling, payment verification logic and n8n event-outbox design | Private source project; preview only, **no confirmed inventory, live payments or production deployment** |
+| **[Kachi & Reuben — Menswear Commerce Platform](https://github.com/okikisteve/ai-automation-portfolio/blob/main/projects/kachi-reuben-commerce-platform.md)** | Responsive menswear storefront preview, owner product studio, serverless order handling, payment verification logic and n8n event-outbox design | Private source; 24 November image integration commit verified, Netlify publication reported; **no confirmed inventory, public availability or live payments** |
 | **[Actor Portfolio Website — Michael Udeoji](https://github.com/okikisteve/ai-automation-portfolio/blob/main/projects/actor-portfolio-website.md)** | Responsive casting portfolio with photography, film credits, social contact and QR-based sharing | Local HTML/Netlify project reviewed; live deployment and QR destination require verification |
 | **[Enterprise IT Operations — 12-Module Simulation](https://github.com/okikisteve/ai-automation-portfolio/blob/main/projects/enterprise-it-operations-simulation.md)** | Mock incident → cross-functional operational decisions → structured executive report | **12 modules simulated**; not connected to client systems |
 | **[Executive Operations Dashboard — Reporting Prototype](https://github.com/okikisteve/ai-automation-portfolio/blob/main/projects/executive-operations-dashboard.md)** | n8n test evidence → Google Sheets reporting model → Looker Studio executive visibility | **Dashboard design / demo reporting**, not production-connected |
@@ -31,6 +32,8 @@ I build **AI-assisted workflow automation and practical business systems** using
 **📁 [Explore my complete automation portfolio](https://github.com/okikisteve/ai-automation-portfolio)**
 
 ### 🔎 Reproducible Technical Examples
+
+- **[Quotation cost controls](https://github.com/okikisteve/ai-automation-portfolio/tree/main/examples/quotation-cost-controls)** — nine new local Node.js tests passed. Five suites now contain 64 test cases; the combined CI run has not yet been verified.
 
 - **[Webhook reliability policy](https://github.com/okikisteve/ai-automation-portfolio/tree/main/examples/reliable-webhook-delivery)** — 19 Node.js tests + an inactive n8n workflow for simulated retry, conflict and duplicate-delivery decisions.
 - **[AI-agent action gate](https://github.com/okikisteve/ai-automation-portfolio/tree/main/examples/agent-action-gate)** — 14 Node.js tests + inactive n8n workflow demonstrating proposed tool-action validation and mandatory human approval.
@@ -89,4 +92,4 @@ I'm interested in **n8n automation, AI operations, CRM automation, workflow deve
 - **LinkedIn:** [Steven Iyere](https://www.linkedin.com/in/emmanuel-okikie-i-8523743b6)
 - **Portfolio:** [AI Automation & Workflow Case Studies](https://github.com/okikisteve/ai-automation-portfolio)
 
-*Updated 21 November 2026 — four reproducible examples, verified 55-test CI and anonymized automation-discovery work.*
+*Updated 24 November 2026 — five reproducible examples, nine new locally passing tests and storefront release-progress evidence.*
