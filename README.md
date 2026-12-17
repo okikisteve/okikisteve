@@ -9,6 +9,24 @@ I build **AI-assisted workflow automation and practical business systems** using
 
 **[55 JavaScript tests previously verified in GitHub Actions](https://github.com/okikisteve/ai-automation-portfolio/actions/runs/44909128270)** · [Nine new locally passing quotation tests](https://github.com/okikisteve/ai-automation-portfolio/tree/main/examples/quotation-cost-controls) · [Runnable n8n workflow examples](https://github.com/okikisteve/ai-automation-portfolio/tree/main/examples) · [Creative storytelling samples](https://github.com/okikisteve/ai-automation-portfolio/tree/main/creative-writing-portfolio)
 
+## Omnify AI — Community learning & responsible automation
+
+My focus is on making practical AI accessible to small businesses and communities, while building secure, auditable automation for organizations.
+
+**[Explore the Omnify AI community initiative](https://github.com/okikisteve/ai-automation-portfolio/blob/main/community/omnify-ai/README.md)** — a proposed Lagos-based, 30-day pilot covering AI literacy, customer enquiry workflows, business productivity, human oversight and responsible AI. The proposed targets are up to five businesses and 20 learners; delivery and outcomes are not yet confirmed.
+
+### Explore my work
+
+| Interest | Start here |
+| --- | --- |
+| Community AI education | [Omnify AI initiative](https://github.com/okikisteve/ai-automation-portfolio/blob/main/community/omnify-ai/README.md) |
+| AI automation & business transformation | [Technical portfolio](https://github.com/okikisteve/ai-automation-portfolio) |
+| AI security & responsible AI | [Agent-action safety demo](https://github.com/okikisteve/ai-automation-portfolio/tree/main/examples/agent-action-gate) |
+| Business reporting | [Executive dashboard prototype](https://github.com/okikisteve/ai-automation-portfolio/blob/main/projects/executive-operations-dashboard.md) |
+| Creative technology | [Creative media portfolio](https://github.com/okikisteve/ai-automation-portfolio/tree/main/creative-media-portfolio) |
+
+**Professional availability:** Global remote roles, project-based AI automation, workflow consulting, responsible AI adoption and community education collaborations. Based in Lagos, Nigeria.
+
 ## 🚀 Selected projects
 
 | Project | What it does | Current evidence |
@@ -56,6 +74,8 @@ Alongside technical automation, I develop **YouTube and short-form scripts, chil
 *Writing samples are original portfolio/spec work; the media case study does not represent an n8n deployment.*
 
 ## 📚 Certificates & professional learning
+
+**Responsible AI focus:** threat modeling, human-in-the-loop decision-making, least-privilege access, data minimization and safe automation design. The [agent-action gate demonstration](https://github.com/okikisteve/ai-automation-portfolio/tree/main/examples/agent-action-gate) illustrates a practical approval safeguard. Credential and training statuses below are retained as documented; no new certificate or credential verification is asserted.
 
 - **AI Security University — Threat Modeling AI Systems:** completion reported 30 November 2026; credential link pending verification.
 
