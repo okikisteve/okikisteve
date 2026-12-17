@@ -44,9 +44,9 @@ I build **AI-assisted workflow automation and practical business systems** using
 
 ## ✍️ Creative writing & AI-assisted production
 
-**[Omnify AI — TikTok video showcase](https://www.tiktok.com/@omnifyai)** — creator-reported fashion advertising, business promotional videos and cinematic storytelling. Individual video playback has not been independently verified.
+**[Omnify AI — TikTok video showcase](https://www.tiktok.com/@omnifyai)** — [five featured video samples](https://github.com/okikisteve/ai-automation-portfolio/blob/main/creative-media-portfolio/README.md#featured-videos), spanning fashion runway advertising, construction education and generative AI storytelling. Direct video links and descriptions are creator-supplied; independent playback verification is pending.
 
-**[AI Video Production & Creative Media Portfolio](https://github.com/okikisteve/ai-automation-portfolio/tree/main/creative-media-portfolio)** — creator-reported fashion runway and commercial advertisements, actor and entertainment website projects, fashion graphics and creative writing. My AI media toolkit includes Runway, Google Veo 3, HeyGen and Higgsfield. The portfolio identifies which work has published evidence and which video links remain pending.
+**[AI Video Production & Creative Media Portfolio](https://github.com/okikisteve/ai-automation-portfolio/tree/main/creative-media-portfolio)** — creator-reported fashion runway and commercial advertisements, actor and entertainment website projects, fashion graphics and creative writing. My AI media toolkit includes Runway, Google Veo 3, HeyGen and Higgsfield. The portfolio identifies which work has published evidence and which video links are available or remain pending.
 
 Alongside technical automation, I develop **YouTube and short-form scripts, children's animation stories, brand copy, email campaigns, landing-page copy and social content**.
 
