@@ -44,6 +44,8 @@ I build **AI-assisted workflow automation and practical business systems** using
 
 ## ✍️ Creative writing & AI-assisted production
 
+**[AI Video Production & Creative Media Portfolio](https://github.com/okikisteve/ai-automation-portfolio/tree/main/creative-media-portfolio)** — creator-reported fashion runway and commercial advertisements, actor and entertainment website projects, fashion graphics and creative writing. My AI media toolkit includes Runway, Google Veo 3, HeyGen and Higgsfield. The portfolio identifies which work has published evidence and which video links remain pending.
+
 Alongside technical automation, I develop **YouTube and short-form scripts, children's animation stories, brand copy, email campaigns, landing-page copy and social content**.
 
 - **[Creative Copywriting & Storytelling Portfolio — six original samples](https://github.com/okikisteve/ai-automation-portfolio/tree/main/creative-writing-portfolio)** — mystery storytelling, children's animation, brand positioning, B2B emails and platform-specific copy.
@@ -52,6 +54,8 @@ Alongside technical automation, I develop **YouTube and short-form scripts, chil
 *Writing samples are original portfolio/spec work; the media case study does not represent an n8n deployment.*
 
 ## 📚 Certificates & professional learning
+
+- **AI Security University — Threat Modeling AI Systems:** completion reported 30 November 2026; credential link pending verification.
 
 - **Oxford–UNESCO AI in the Public Sector:** orientation and Modules 1–5 learning activities and quizzes completed (2026). This is a coursework statement, **not a claim of an awarded certificate**.
 - **IBM short course:** completion certificate reported; exact course title and credential URL to be verified before publishing.
@@ -92,4 +96,4 @@ I'm interested in **n8n automation, AI operations, CRM automation, workflow deve
 - **LinkedIn:** [Steven Iyere](https://www.linkedin.com/in/emmanuel-okikie-i-8523743b6)
 - **Portfolio:** [AI Automation & Workflow Case Studies](https://github.com/okikisteve/ai-automation-portfolio)
 
-*Updated 24 November 2026 — five reproducible examples, nine new locally passing tests and storefront release-progress evidence.*
+*Updated 17 December 2026 — added creative media portfolio and AI security training; previous technical evidence retained.*
